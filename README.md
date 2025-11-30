@@ -27,12 +27,3 @@ The exercise was to simulate **Olympic medal ceremonies** using Java threads, wi
   - `CeremonyData` – holds collections of all domain objects.
   - `Main` – parses the input files, constructs the model, starts and joins all ceremonies.
 
-### How to build & run
-From this directory:
-
-```bash
-javac src/*.java
-java -cp src Main <events-file> <nations-file> <athletes-file> <ceremonies-file>
-```
-
-You can plug in your own input files as long as they follow the formats described in the assignment PDF.
